@@ -1,5 +1,7 @@
 # QA Pulse
 
+**Español** · [English](README.en.md)
+
 Tablero de resultados de pruebas: recibe reportes JSON de **Playwright**, guarda cada ejecución en
 **MySQL** y muestra la tendencia de aprobadas/fallidas y las **pruebas inestables (flaky)**.
 
