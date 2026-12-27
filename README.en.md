@@ -1,5 +1,7 @@
 # QA Pulse
 
+[![CI](https://github.com/A1rlay/qa-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/A1rlay/qa-pulse/actions/workflows/ci.yml)
+
 [Español](README.md) · **English**
 
 A test results dashboard. It receives **Playwright** JSON reports, stores every run in **MySQL**, and
@@ -7,6 +9,8 @@ shows the pass/fail trend and which tests are **flaky**.
 
 Built with **Ruby on Rails 8.1** as the final project for a university Web Systems course. The interface
 is in Spanish.
+
+![QA Pulse dashboard with the latest run and the trend of the last 20](docs/images/dashboard.webp)
 
 ## What you can see
 

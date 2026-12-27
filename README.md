@@ -1,6 +1,12 @@
 # QA Pulse
 
+[![CI](https://github.com/A1rlay/qa-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/A1rlay/qa-pulse/actions/workflows/ci.yml)
+
 **Español** · [English](README.en.md)
+
+> A dashboard for Playwright test results: trends, flaky tests and what changed between runs. [Read this in English](README.en.md).
+
+![Tablero de QA Pulse con la última ejecución y la tendencia de las últimas 20](docs/images/dashboard.webp)
 
 Tablero de resultados de pruebas: recibe reportes JSON de **Playwright**, guarda cada ejecución en
 **MySQL** y muestra la tendencia de aprobadas/fallidas y las **pruebas inestables (flaky)**.
